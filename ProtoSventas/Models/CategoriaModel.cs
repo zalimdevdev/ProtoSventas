@@ -1,3 +1,5 @@
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 namespace ProtoSventas.Models;
 
 public class Categoria
@@ -6,7 +8,7 @@ public class Categoria
     public int IdCategoria { get; set; }
 
     [Required]
-    [StringLength(100)]
+//    [StringLength(100)]
     public string? Nombre { get; set; }
 
     public string? Descripcion { get; set; }

@@ -1,4 +1,5 @@
-
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 namespace ProtoSventas.Models;
 
 public class Factura
@@ -7,7 +8,7 @@ public class Factura
     public int IdFactura { get; set; }
 
     [Required]
-    [StringLength(50)]
+   [StringLength(50)]
     [Display(Name = "Número de Factura")]
     public string? NumeroFactura { get; set; }
 
@@ -15,14 +16,14 @@ public class Factura
     public DateTime FechaHora { get; set; }
 
     [Required]
-    [Column(TypeName = "decimal(10, 2)")]
+   [Column(TypeName = "decimal(10, 2)")]
     public decimal Subtotal { get; set; }
 
     [Required]
-    [Column(TypeName = "decimal(10, 2)")]
+   [Column(TypeName = "decimal(10, 2)")]
     public decimal Impuesto { get; set; }
     
-    [Column(TypeName = "decimal(10, 2)")]
+   [Column(TypeName = "decimal(10, 2)")]
     public decimal Descuento { get; set; }
 
     [Required]

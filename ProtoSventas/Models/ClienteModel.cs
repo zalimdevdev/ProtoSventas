@@ -1,4 +1,5 @@
-
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 namespace ProtoSventas.Models;
 
 public class Cliente
@@ -6,7 +7,7 @@ public class Cliente
     [Key]
     public int IdCliente { get; set; }
 
-    [Required]
+ //   [Required]
     [StringLength(150)]
     public string? Nombre { get; set; }
 
