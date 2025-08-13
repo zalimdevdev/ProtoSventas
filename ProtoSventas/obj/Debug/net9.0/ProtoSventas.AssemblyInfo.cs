@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ProtoSventas")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5fcfcf31938864ef77fb50b2ddd12a2f7ba96cf5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dd640aecfc85240faa22431ac47dbe6b728a3a79")]
 [assembly: System.Reflection.AssemblyProductAttribute("ProtoSventas")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ProtoSventas")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
